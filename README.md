@@ -34,7 +34,7 @@ Backups are saved in a directory `./amnezia-opt-backups/`
 ### Important
 
 - Restoring will restart your containers
-- Test restores carefully 
+- Test restores carefully
 - Keep your backups safe
 
 ## License
